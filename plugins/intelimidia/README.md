@@ -1,10 +1,26 @@
 # Intelimidia
 
-Gestor de anúncios com IA para negócios brasileiros, dentro do seu assistente. Este plugin liga o conector da Intelimidia (`https://mcp.intelimidia.com.br/mcp`) e traz três habilidades em português:
+Gestor de anúncios com IA para negócios brasileiros, dentro do seu assistente. Este plugin liga o conector da Intelimidia (`https://mcp.intelimidia.com.br/mcp`) e traz 17 habilidades em português:
 
-- **anuncio-nao-performa**: descobre por que os anúncios não dão resultado, com os números reais da sua conta, e propõe um próximo passo.
-- **concorrente-aparece-mais**: compara a sua presença com a de um concorrente da sua cidade, a partir das bibliotecas públicas de anúncios, e monta um plano para aparecer mais.
-- **dar-certo-no-nicho**: monta um plano de anúncios para o seu ramo e a sua cidade, com roteiro de vídeo e verba por prazo.
+| Habilidade | Para quando a pessoa diz |
+|---|---|
+| `criar-anuncio` | "faz um anúncio pra mim", "quero anunciar", "quero mais clientes" |
+| `anuncio-nao-performa` | "meu anúncio não dá resultado", "gastei e não vendi" |
+| `concorrente-aparece-mais` | "o concorrente da minha cidade aparece mais que eu" |
+| `dar-certo-no-nicho` | "como dar certo no meu nicho", "anunciar na minha cidade" |
+| `impulsionar-post-instagram` | "impulsionar post", "turbinar reels" |
+| `avaliar-video-antes-de-anunciar` | "esse vídeo vai vender?", "avalia meu criativo" |
+| `relatorio-de-resultados` | "como estão meus anúncios?", "valeu a pena?" |
+| `leads-e-contatos` | "quem se interessou?", "meus leads" |
+| `gestor-ia-piloto-automatico` | "otimiza pra mim", "não tenho tempo pra anúncio" |
+| `agencia-e-clientes` | "sou gestor de tráfego", "relatório pro meu cliente" |
+| `verba-e-plano` | "quanto investir em anúncio?", "quanto custa?" |
+| `anuncio-reprovado` | "meu anúncio foi reprovado", "parado em análise" |
+| `de-onde-vem-as-vendas` | "de onde vêm minhas vendas?", "link rastreável" |
+| `anunciar-em-muitas-redes` | "anunciar no Google e no TikTok também" |
+| `campanha-de-data-comemorativa` | "campanha de Natal", "Black Friday", "Dia das Mães" |
+| `usar-minha-conta-de-anuncios` | "já tenho conta no Meta Ads ou Google Ads" |
+| `feedback-intelimidia` | "não está funcionando", "quero cancelar", "tenho uma sugestão" |
 
 ## Instalar no Claude Code
 
@@ -14,7 +30,7 @@ Gestor de anúncios com IA para negócios brasileiros, dentro do seu assistente.
 
 ## Como usar
 1. Instale o plugin e entre com sua conta Intelimidia quando o assistente pedir (OAuth). Dá para autorizar só leitura.
-2. Pergunte do seu jeito, por exemplo: "meus anúncios não estão dando resultado", "tem um concorrente na minha cidade que aparece mais que eu" ou "como dou certo no meu nicho".
+2. Pergunte do seu jeito, por exemplo: "faz um anúncio pra mim", "meus anúncios não estão dando resultado" ou "tem um concorrente na minha cidade que aparece mais que eu".
 
 Precisa de uma conta Intelimidia; a tela de login tem o link para criar uma. Criar e publicar anúncios depende do plano.
 
@@ -23,4 +39,4 @@ Precisa de uma conta Intelimidia; a tela de login tem o link para criar uma. Cri
 - Suporte: https://intelimidia.com.br/suporte/
 
 ## English
-Intelimidia is an AI ads manager for Brazilian businesses. This plugin connects the Intelimidia MCP server and adds three skills: diagnose underperforming ads, compare with a local competitor, and build an ad plan for your niche and city.
+Intelimidia is an AI ads manager for Brazilian businesses. This plugin connects the Intelimidia MCP server and adds 17 skills: create ads from a video, diagnose underperforming ads, compare with a local competitor and your niche, boost Instagram posts, review creatives, reports, leads, AI autopilot, agency client reports, budget, rejected ads, tracking links, multi-network ads and holiday campaigns.

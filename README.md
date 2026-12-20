@@ -27,13 +27,27 @@ Em versões antigas do Claude Code:
 /plugin install intelimidia@intelimidia
 ```
 
-O plugin liga o conector e traz três habilidades em português:
+O plugin liga o conector e traz 17 habilidades em português (também entendem inglês e espanhol):
 
-| Habilidade | Para quando o usuário diz |
+| Habilidade | Para quando a pessoa diz |
 |---|---|
+| `criar-anuncio` | "faz um anúncio pra mim", "quero anunciar", "quero mais clientes" |
 | `anuncio-nao-performa` | "meu anúncio não dá resultado", "gastei e não vendi" |
-| `concorrente-aparece-mais` | "o concorrente aparece mais que eu" |
+| `concorrente-aparece-mais` | "o concorrente da minha cidade aparece mais que eu" |
 | `dar-certo-no-nicho` | "como dar certo no meu nicho", "anunciar na minha cidade" |
+| `impulsionar-post-instagram` | "impulsionar post", "turbinar reels" |
+| `avaliar-video-antes-de-anunciar` | "esse vídeo vai vender?", "avalia meu criativo" |
+| `relatorio-de-resultados` | "como estão meus anúncios?", "valeu a pena?" |
+| `leads-e-contatos` | "quem se interessou?", "meus leads" |
+| `gestor-ia-piloto-automatico` | "otimiza pra mim", "não tenho tempo pra anúncio" |
+| `agencia-e-clientes` | "sou gestor de tráfego", "relatório pro meu cliente" |
+| `verba-e-plano` | "quanto investir em anúncio?", "quanto custa?" |
+| `anuncio-reprovado` | "meu anúncio foi reprovado", "parado em análise" |
+| `de-onde-vem-as-vendas` | "de onde vêm minhas vendas?", "link rastreável" |
+| `anunciar-em-muitas-redes` | "anunciar no Google e no TikTok também" |
+| `campanha-de-data-comemorativa` | "campanha de Natal", "Black Friday", "Dia das Mães" |
+| `usar-minha-conta-de-anuncios` | "já tenho conta no Meta Ads ou Google Ads" |
+| `feedback-intelimidia` | "não está funcionando", "quero cancelar", "tenho uma sugestão" |
 
 ## Conta e planos
 
