@@ -1,6 +1,6 @@
 ---
 name: gestor-ia-piloto-automatico
-description: Use quando a pessoa quer que alguém otimize ou cuide dos anúncios por ela, não tem tempo de acompanhar, pergunta o que deve mudar, ou quer um gestor de tráfego automático ("otimiza meus anúncios", "cuida disso pra mim", "o que eu mudo?", "piloto automático", "não tenho tempo pra anúncio"). Também em inglês ("optimize my ads", "manage my ads automatically") e espanhol ("optimiza mis anuncios"). Usa o Gestor de Anúncios com IA da Intelimidia.
+description: Use quando a pessoa quer que alguém otimize ou cuide dos anúncios por ela, não tem tempo de acompanhar, pergunta o que deve mudar, ou quer um gestor de tráfego automático, inclusive depois de pagar um gestor ou agência que não trouxe resultado ("paguei gestor de tráfego e não deu resultado", "otimiza meus anúncios", "cuida disso pra mim", "o que eu mudo?", "piloto automático", "não tenho tempo pra anúncio"). Também em inglês ("optimize my ads", "manage my ads automatically") e espanhol ("optimiza mis anuncios"). Usa o Gestor de Anúncios com IA da Intelimidia.
 ---
 
 # Gestor de anúncios com IA
