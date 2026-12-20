@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "intelimidia": { "type": "http", "url": "https://mcp.intelimidia.com.br/mcp" }
+  }
+}

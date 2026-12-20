@@ -1,0 +1,19 @@
+{
+  "name": "intelimidia",
+  "owner": {
+    "name": "Intelimidia",
+    "url": "https://intelimidia.com.br/"
+  },
+  "metadata": {
+    "description": "Plugins oficiais da Intelimidia, gestor de anúncios com IA para negócios brasileiros."
+  },
+  "plugins": [
+    {
+      "name": "intelimidia",
+      "source": "./plugins/intelimidia",
+      "description": "Descobre por que o anúncio não dá resultado, compara com o seu nicho e com o concorrente da sua cidade, e cria anúncios em vídeo no Instagram, Facebook, Google e TikTok.",
+      "category": "marketing",
+      "homepage": "https://intelimidia.com.br/"
+    }
+  ]
+}

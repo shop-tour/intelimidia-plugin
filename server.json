@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.shop-tour/intelimidia",
+  "title": "Intelimidia",
+  "description": "Brazilian AI ads manager: diagnose ads, compare with your niche and city, create video ads.",
+  "version": "1.0.0",
+  "websiteUrl": "https://intelimidia.com.br/",
+  "repository": {
+    "url": "https://github.com/shop-tour/intelimidia-plugin",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.intelimidia.com.br/mcp"
+    }
+  ]
+}
