@@ -1,6 +1,6 @@
 ---
 name: de-onde-vem-as-vendas
-description: Use quando a pessoa quer saber de onde vêm os clientes ou as vendas, qual rede ou campanha traz mais gente, ou quer um link rastreável para a bio, o WhatsApp ou a loja ("de onde vêm minhas vendas?", "qual rede traz cliente?", "link rastreável", "medir resultado do anúncio", "link pra bio"). Também em inglês ("track where my sales come from", "tracking link") e espanhol ("¿de dónde vienen mis ventas?"). Usa os links rastreáveis e as métricas da Intelimidia.
+description: Use quando a pessoa quer saber de onde vêm os clientes ou as vendas, qual rede ou campanha traz mais gente, ou quer um link rastreável para a bio, o WhatsApp ou a loja ("de onde vêm minhas vendas?", "qual rede traz cliente?", "link rastreável", "medir resultado do anúncio", "link pra bio", "o Facebook Ads mostra um número de vendas e a loja mostra outro"). Também em inglês ("track where my sales come from", "tracking link") e espanhol ("¿de dónde vienen mis ventas?"). Usa os links rastreáveis e as métricas da Intelimidia.
 ---
 
 # De onde vêm as vendas

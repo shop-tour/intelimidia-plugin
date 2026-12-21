@@ -1,6 +1,6 @@
 ---
 name: concorrente-aparece-mais
-description: Use quando a pessoa diz que um concorrente da cidade ou do bairro aparece mais que ela, está em todo lugar no Instagram, rouba os clientes, ou pergunta como passar o concorrente, "como aparecer mais que a loja X", "meu concorrente anuncia e eu não". Também "competitor shows up more than me in my city" e "mi competencia aparece más que yo". Compara com dados e monta um plano para aparecer mais na região.
+description: Use quando a pessoa diz que um concorrente da cidade ou do bairro aparece mais que ela, está em todo lugar no Instagram, rouba os clientes, ou pergunta como passar o concorrente, "como aparecer mais que a loja X", "meu concorrente anuncia e eu não", "paguei tráfego e Google Meu Negócio, mas o cliente continua indo no concorrente do bairro". Também "competitor shows up more than me in my city" e "mi competencia aparece más que yo". Compara com dados e monta um plano para aparecer mais na região.
 ---
 
 # Concorrente aparece mais: comparar e reagir

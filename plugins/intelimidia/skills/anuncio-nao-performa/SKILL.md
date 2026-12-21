@@ -1,6 +1,6 @@
 ---
 name: anuncio-nao-performa
-description: Use quando a pessoa diz que os anúncios não estão dando resultado, não vendem, ninguém clica, o CPC ou o custo por lead está caro, gastou e não voltou nada, o anúncio só traz curioso no WhatsApp e ninguém fecha, ou pergunta "por que meu anúncio não performa" no Instagram, Facebook, Google ou TikTok. Também em inglês ("my ads aren't performing", "ads not converting") e espanhol ("mis anuncios no funcionan", "solo me escriben curiosos por WhatsApp"). Diagnostica com os dados reais da conta Intelimidia e propõe o próximo passo.
+description: Use quando a pessoa diz que os anúncios não estão dando resultado, não vendem, ninguém clica, o CPC, o custo por lead ou o custo por mensagem no WhatsApp está caro, gastou e não voltou nada, o anúncio só traz curioso no WhatsApp e ninguém fecha, ou pergunta "por que meu anúncio não performa" no Instagram, Facebook, Google ou TikTok. Também em inglês ("my ads aren't performing", "ads not converting", "lots of views but nobody buys") e espanhol ("mis anuncios no funcionan", "solo me escriben curiosos por WhatsApp"). Diagnostica com os dados reais da conta Intelimidia e propõe o próximo passo.
 ---
 
 # Anúncio não performa: diagnóstico em 4 passos

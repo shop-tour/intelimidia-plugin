@@ -1,6 +1,6 @@
 ---
 name: usar-minha-conta-de-anuncios
-description: Use quando a pessoa já tem conta própria no Gerenciador de Anúncios da Meta ou no Google Ads e quer usar ela, ver quais contas estão conectadas, trocar a conta padrão ou entender a diferença entre a conta dela e a da Intelimidia ("já tenho conta no Meta Ads", "usar meu Google Ads", "conectar minha conta de anúncios"). Também em inglês ("use my own Meta ad account") e espanhol ("usar mi cuenta de anuncios"). Gerencia as contas de anúncio conectadas à Intelimidia.
+description: Use quando a pessoa já tem conta própria no Gerenciador de Anúncios da Meta ou no Google Ads e quer usar ela, ver quais contas estão conectadas, trocar a conta padrão ou entender a diferença entre a conta dela e a da Intelimidia ("já tenho conta no Meta Ads", "usar meu Google Ads", "conectar minha conta de anúncios", "a agência desligou minhas campanhas, como recomeço sozinho na minha conta?"). Também em inglês ("use my own Meta ad account") e espanhol ("usar mi cuenta de anuncios"). Gerencia as contas de anúncio conectadas à Intelimidia.
 ---
 
 # Usar a minha conta de anúncios
