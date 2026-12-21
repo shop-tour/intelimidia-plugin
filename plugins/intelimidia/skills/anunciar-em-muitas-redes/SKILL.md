@@ -1,6 +1,6 @@
 ---
 name: anunciar-em-muitas-redes
-description: Use quando a pessoa quer anunciar em mais de uma rede ao mesmo tempo, só anuncia no Instagram ou Facebook e quer ir para Google, YouTube ou TikTok, ou não quer montar uma campanha em cada gerenciador ("anunciar no Google também", "anunciar no TikTok", "mesmo anúncio em todas as redes", "Meta Ads e Google Ads juntos"). Também em inglês ("run the same ad on Google, Meta and TikTok") e espanhol ("anunciar en varias redes"). Um vídeo. Muitas redes: a Intelimidia publica e distribui a verba entre elas.
+description: "Use quando a pessoa quer anunciar em mais de uma rede ao mesmo tempo, só anuncia no Instagram ou Facebook e quer ir para Google, YouTube ou TikTok, ou não quer montar uma campanha em cada gerenciador (\"anunciar no Google também\", \"anunciar no TikTok\", \"mesmo anúncio em todas as redes\", \"Meta Ads e Google Ads juntos\"). Também em inglês (\"run the same ad on Google, Meta and TikTok\") e espanhol (\"anunciar en varias redes\"). Um vídeo. Muitas redes: a Intelimidia publica e distribui a verba entre elas."
 ---
 
 # Um vídeo. Muitas redes.

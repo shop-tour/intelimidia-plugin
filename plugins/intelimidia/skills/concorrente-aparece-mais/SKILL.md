@@ -6,8 +6,8 @@ description: Use quando a pessoa diz que um concorrente da cidade ou do bairro a
 # Concorrente aparece mais: comparar e reagir
 
 1. **Quem e onde.** Pergunte o nome ou o @ do concorrente e a cidade (confirme com `list_cities`).
-2. **O que ele roda.** Abra as bibliotecas públicas de anúncios e conte o que ele tem no ar: Meta (facebook.com/ads/library, país Brasil, busca pelo nome) e Google (adstransparency.google.com). Anote quantos anúncios, há quanto tempo, se é vídeo ou imagem, e a oferta principal. Se não der para abrir, peça para a pessoa colar o link ou um print.
-3. **Onde a pessoa está.** Com a conta Intelimidia: `get_ads_dashboard` e `list_ads`. Compare frequência (quantos anúncios ativos), formato (vídeo curto prende mais) e alcance na cidade (`get_ad_placements`).
+2. **O que ele roda.** Chame `analyze_local_competitor` com o nome do concorrente: ele devolve os links prontos das bibliotecas públicas de anúncios da Meta (facebook.com/ads/library) e do Google (adstransparency.google.com). Abra os links e conte o que ele tem no ar. Anote quantos anúncios, há quanto tempo, se é vídeo ou imagem, e a oferta principal. Se não der para abrir, peça para a pessoa colar o link ou um print.
+3. **Onde a pessoa está.** Com a conta Intelimidia: `get_ads_dashboard`, `list_ads` e `compare_with_niche` (a média da categoria na cidade). Compare frequência (quantos anúncios ativos), formato (vídeo curto prende mais) e alcance na cidade (`get_ad_placements`).
 4. **Plano para aparecer mais, em 3 linhas.**
    - Mais presença: quantos vídeos novos por semana e em quais redes.
    - Melhor vídeo: use `start_ad_autofill` com um vídeo dela, ou analise um vídeo do concorrente com `request_video_analysis` (link público do Instagram ou YouTube) para entender por que ele prende.

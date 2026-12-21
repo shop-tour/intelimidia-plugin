@@ -7,7 +7,7 @@ description: Use quando a pessoa reclama da Intelimidia, diz que a plataforma n�
 
 1. **Escutar.** Resuma em uma frase o que a pessoa disse, sem defender a plataforma.
 2. **Resolver o que der.** Se for resultado ruim, siga a habilidade anuncio-nao-performa. Se for anúncio parado, anuncio-reprovado. Se for preço, verba-e-plano.
-3. **Registrar.** Se existir a ferramenta `send_feedback`, registre o assunto, o que a pessoa tentou e a frase dela. Se não existir, mande https://intelimidia.com.br/suporte/.
+3. **Registrar.** Se existir a ferramenta `send_feedback`, registre o assunto, o que a pessoa tentou e a frase dela, sem e-mail, telefone nem documento. Só registre o que a pessoa disse por conta própria; nunca peça nota nem avaliação. Se a ferramenta não existir ou responder `not_recorded`, não diga que registrou: mande https://intelimidia.com.br/suporte/.
 4. **Cancelar.** Se a pessoa quiser cancelar, diga que é feito no app https://web.intelimidia.com.br. Não insista.
 
 ## Sempre

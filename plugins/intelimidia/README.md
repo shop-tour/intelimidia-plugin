@@ -38,5 +38,11 @@ Precisa de uma conta Intelimidia; a tela de login tem o link para criar uma. Cri
 - Privacidade: https://intelimidia.com.br/privacidade/
 - Suporte: https://intelimidia.com.br/suporte/
 
+## Dados e serviços externos
+- **Conector da Intelimidia** (`https://mcp.intelimidia.com.br/mcp`): lê os dados da sua conta, como anúncios, resultados, clientes e contatos recebidos, só com a sua autorização. O registro de uso (qual ferramenta, quando, se deu certo) fica guardado por 90 dias, sem o conteúdo da conversa.
+- **Bibliotecas públicas de anúncios** da Meta (`facebook.com/ads/library`) e do Google (`adstransparency.google.com`): a habilidade `concorrente-aparece-mais` busca nelas o nome do concorrente que você informar. Nenhum dado da sua conta é enviado.
+
 ## English
 Intelimidia is an AI ads manager for Brazilian businesses. This plugin connects the Intelimidia MCP server and adds 17 skills: create ads from a video, diagnose underperforming ads, compare with a local competitor and your niche, boost Instagram posts, review creatives, reports, leads, AI autopilot, agency client reports, budget, rejected ads, tracking links, multi-network ads and holiday campaigns.
+
+**Data and external services.** The connector reads your Intelimidia account data (ads, results, clients, leads) with your authorization; the usage log (which tool, when, whether it worked) is kept for 90 days, without conversation content. The `concorrente-aparece-mais` skill also searches the public Meta Ad Library (`facebook.com/ads/library`) and Google Ads Transparency Center (`adstransparency.google.com`) for the competitor name you give; no account data is sent there.

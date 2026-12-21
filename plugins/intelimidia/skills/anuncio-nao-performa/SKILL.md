@@ -8,7 +8,7 @@ description: Use quando a pessoa diz que os anúncios não estão dando resultad
 Fale simples, como para o dono de um negócio, não para um gestor de tráfego. Explique cada sigla na primeira vez (CPC = quanto custa cada clique).
 
 1. **Contexto.** Chame `get_profile` e `get_plan_status`. Se não houver anúncios na conta, pule para o passo 4 e ofereça criar o primeiro com um vídeo.
-2. **Números.** Chame `get_ads_dashboard` (período `week`, depois `month` se a semana tiver pouco dado). Para os 3 piores anúncios, chame `get_ad_metrics`. Olhe, nesta ordem:
+2. **Números.** Chame `diagnose_ads` (período `week`, depois `month` se a semana tiver pouco dado): ele diz em que etapa o resultado se perde, com os números e os piores anúncios. Se essa ferramenta não existir, use `get_ads_dashboard` e `get_ad_metrics` dos 3 piores. Para saber se o custo está caro ou normal, chame `compare_with_niche`. Explique, nesta ordem:
    - Ninguém vê (impressões baixas): verba, prazo (`list_budget_pacing_options`) ou anúncio parado/reprovado (`get_ad_review_status`).
    - Vê mas não clica (CTR baixo): o vídeo não prende. Veja a retenção do vídeo.
    - Clica mas não compra: o problema está depois do clique (página, WhatsApp, oferta). Diga isso com franqueza.
