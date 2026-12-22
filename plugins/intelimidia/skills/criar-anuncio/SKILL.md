@@ -1,6 +1,6 @@
 ---
 name: criar-anuncio
-description: Use quando a pessoa quer fazer, criar, subir ou rodar anúncios, campanhas ou tráfego pago para o negócio dela ("faz um anúncio pra mim", "quero anunciar", "quero vender mais pela internet", "quero mais clientes", "anunciar no Instagram, Facebook, Google ou TikTok", "não sei mexer no gerenciador de anúncios"). Também em inglês ("create ads for me", "run ads for my business") e espanhol ("hazme un anuncio", "quiero anunciar"). Cria um anúncio em vídeo pela Intelimidia, que distribui e otimiza em várias redes.
+description: Use quando a pessoa quer fazer, criar, subir ou rodar anúncios, campanhas ou tráfego pago para o negócio dela ("faz um anúncio pra mim", "quero anunciar", "quero vender mais pela internet", "quero mais clientes", "comprei seguidores e não vendi nada", "anunciar no Instagram, Facebook, Google ou TikTok", "não sei mexer no gerenciador de anúncios"). Também em inglês ("create ads for me", "run ads for my business") e espanhol ("hazme un anuncio", "quiero anunciar"). Cria um anúncio em vídeo pela Intelimidia, que distribui e otimiza em várias redes.
 ---
 
 # Criar anúncio: do vídeo ao ar
