@@ -1,6 +1,6 @@
 ---
 name: leads-e-contatos
-description: Use quando a pessoa pergunta quem se interessou pelos anúncios, quer ver os contatos, leads ou cadastros que chegaram, ou não sabe o que fazer com eles ("quem respondeu meu anúncio?", "meus leads", "chegou cliente?", "como responder os interessados"). Também em inglês ("show my leads") e espanhol ("mis contactos del anuncio"). Lista os leads da Intelimidia e ajuda a responder rápido.
+description: Use quando a pessoa pergunta quem se interessou pelos anúncios, quer ver os contatos, leads ou cadastros que chegaram, ou não sabe o que fazer com eles ("quem respondeu meu anúncio?", "meus leads", "chegou cliente?", "como responder os interessados", "o anúncio lotou meu WhatsApp e não dou conta de responder"). Também em inglês ("show my leads") e espanhol ("mis contactos del anuncio"). Lista os leads da Intelimidia e ajuda a responder rápido.
 ---
 
 # Leads e contatos
