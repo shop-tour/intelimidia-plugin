@@ -1,6 +1,6 @@
 ---
 name: campanha-de-data-comemorativa
-description: Use quando a pessoa quer anunciar uma promoção, um lançamento ou uma data comemorativa (Natal, Ano Novo, volta às aulas, Carnaval, Páscoa, Dia das Mães, Dia dos Namorados, Dia dos Pais, Dia das Crianças, Black Friday) ou um evento da loja ("campanha de Natal", "promoção de Black Friday", "anúncio para o Dia das Mães", "lançamento de produto"). Também em inglês ("holiday ad campaign") e espanhol ("campaña de Navidad"). Monta a campanha com prazo certo na Intelimidia.
+description: Use quando a pessoa quer anunciar uma promoção, um lançamento ou uma data comemorativa (Natal, Ano Novo, volta às aulas, Carnaval, Páscoa, Dia das Mães, Dia dos Namorados, Dia dos Pais, Dia das Crianças, Black Friday) ou um evento da loja ("campanha de Natal", "promoção de Black Friday", "anúncio para o Dia das Mães", "lançamento de produto", "janeiro é fraco na minha loja, vale anunciar depois do Natal?"). Também em inglês ("holiday ad campaign") e espanhol ("campaña de Navidad"). Monta a campanha com prazo certo na Intelimidia.
 ---
 
 # Campanha de data comemorativa

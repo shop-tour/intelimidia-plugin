@@ -1,6 +1,6 @@
 ---
 name: anuncio-reprovado
-description: Use quando o anúncio foi reprovado, rejeitado, barrado, está parado em análise há muito tempo ou não começou a rodar ("meu anúncio foi reprovado", "anúncio em análise", "por que meu anúncio não está no ar?", "anúncio rejeitado no Facebook"). Também em inglês ("my ad was rejected", "ad stuck in review") e espanhol ("mi anuncio fue rechazado"). Mostra o motivo na Intelimidia e ajuda a corrigir.
+description: Use quando o anúncio foi reprovado, rejeitado, barrado, está parado em análise há muito tempo ou não começou a rodar ("meu anúncio foi reprovado", "anúncio em análise", "por que meu anúncio não está no ar?", "anúncio rejeitado no Facebook", "pesquiso no Google e não vejo meu anúncio, ele está rodando mesmo?"). Também em inglês ("my ad was rejected", "ad stuck in review") e espanhol ("mi anuncio fue rechazado"). Mostra o motivo na Intelimidia e ajuda a corrigir.
 ---
 
 # Anúncio reprovado ou parado

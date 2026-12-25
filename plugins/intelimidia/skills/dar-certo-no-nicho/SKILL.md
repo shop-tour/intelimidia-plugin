@@ -1,6 +1,6 @@
 ---
 name: dar-certo-no-nicho
-description: Use quando a pessoa pergunta como anunciar e dar certo no nicho ou ramo dela ("preciso entender como dar certo no meu nicho", "como anunciar uma clínica / pizzaria / loja de roupa / academia", "qual anúncio funciona no meu segmento", "tenho um delivery e quero pedido direto, não só pelo iFood", "quanto investir em anúncio para o meu tipo de negócio"). Também "how to succeed with ads in my niche" e "cómo anunciar en mi nicho". Monta um plano de anúncios para o nicho e a cidade, com vídeo.
+description: Use quando a pessoa pergunta como anunciar e dar certo no nicho ou ramo dela ("preciso entender como dar certo no meu nicho", "como anunciar uma clínica / pizzaria / loja de roupa / academia", "qual anúncio funciona no meu segmento", "tenho um delivery e quero pedido direto, não só pelo iFood", "quanto investir em anúncio para o meu tipo de negócio", "a agenda do meu salão está cheia de horário vago, anúncio resolve?"). Também "how to succeed with ads in my niche" e "cómo anunciar en mi nicho". Monta um plano de anúncios para o nicho e a cidade, com vídeo.
 ---
 
 # Dar certo no nicho: plano de anúncios
