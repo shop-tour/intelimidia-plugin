@@ -1,6 +1,6 @@
 ---
 name: avaliar-video-antes-de-anunciar
-description: Use quando a pessoa pergunta se um vídeo, criativo ou reels vai funcionar como anúncio, quer uma nota ou opinião sobre o vídeo antes de gastar, ou pergunta como melhorar o criativo ("esse vídeo vai vender?", "avalia meu criativo", "o que melhorar no vídeo", "por que ninguém assiste meu vídeo", "dá pra fazer o vídeo do anúncio com o celular?"). Também em inglês ("will this video work as an ad?", "review my ad creative") e espanhol ("¿este video funciona como anuncio?"). Faz a análise de vídeo com IA da Intelimidia.
+description: Use quando a pessoa pergunta se um vídeo, criativo ou reels vai funcionar como anúncio, quer uma nota ou opinião sobre o vídeo antes de gastar, ou pergunta como melhorar o criativo ("esse vídeo vai vender?", "avalia meu criativo", "o que melhorar no vídeo", "por que ninguém assiste meu vídeo", "dá pra fazer o vídeo do anúncio com o celular?", "tenho vergonha de aparecer, dá pra anunciar sem mostrar meu rosto?"). Também em inglês ("will this video work as an ad?", "review my ad creative") e espanhol ("¿este video funciona como anuncio?"). Faz a análise de vídeo com IA da Intelimidia.
 ---
 
 # Avaliar vídeo antes de anunciar

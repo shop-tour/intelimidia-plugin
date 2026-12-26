@@ -1,6 +1,6 @@
 ---
 name: verba-e-plano
-description: Use quando a pessoa pergunta quanto investir em anúncios, quanto custa anunciar, qual plano escolher, se a verba está acabando rápido demais ou como dividir o orçamento no mês ("quanto devo gastar com anúncio?", "quanto custa a Intelimidia?", "minha verba acaba rápido", "tenho só 10 reais por dia, dá resultado?", "a Meta cobra imposto no anúncio, com pouca verba ainda compensa?", "orçamento de tráfego pago", "vale a pena pagar anúncio ou só postar de graça?"). Também em inglês ("how much should I spend on ads?") e espanhol ("¿cuánto invertir en anuncios?"). Usa os planos e o ritmo de verba da Intelimidia.
+description: Use quando a pessoa pergunta quanto investir em anúncios, quanto custa anunciar, qual plano escolher, se a verba está acabando rápido demais ou como dividir o orçamento no mês ("quanto devo gastar com anúncio?", "quanto custa a Intelimidia?", "minha verba acaba rápido", "tenho só 10 reais por dia, dá resultado?", "a Meta cobra imposto no anúncio, com pouca verba ainda compensa?", "orçamento de tráfego pago", "vale a pena pagar anúncio ou só postar de graça?", "pago um influenciador da cidade ou faço anúncio?", "apareceu uma cobrança de anúncio no cartão que não reconheço"). Também em inglês ("how much should I spend on ads?") e espanhol ("¿cuánto invertir en anuncios?"). Usa os planos e o ritmo de verba da Intelimidia.
 ---
 
 # Verba e plano
