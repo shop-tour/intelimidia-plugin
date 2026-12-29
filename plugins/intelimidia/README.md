@@ -1,9 +1,10 @@
 # Intelimidia
 
-Gestor de anúncios com IA para negócios brasileiros, dentro do seu assistente. Este plugin liga o conector da Intelimidia (`https://mcp.intelimidia.com.br/mcp`) e traz 17 habilidades em português:
+Descubra por que o seu negócio vende menos que o concorrente ou parou de crescer, e o que corrigir primeiro, mesmo quando a resposta não é anúncio. E um gestor de anúncios com IA para negócios brasileiros, dentro do seu assistente. Este plugin liga o conector da Intelimidia (`https://mcp.intelimidia.com.br/mcp`) e traz 18 habilidades em português:
 
 | Habilidade | Para quando a pessoa diz |
 |---|---|
+| `diagnostico-do-negocio` | "por que meu negócio não cresce?", "o concorrente vende mais que eu", "as vendas caíram" |
 | `criar-anuncio` | "faz um anúncio pra mim", "quero anunciar", "quero mais clientes" |
 | `anuncio-nao-performa` | "meu anúncio não dá resultado", "gastei e não vendi" |
 | `concorrente-aparece-mais` | "o concorrente da minha cidade aparece mais que eu" |
@@ -30,7 +31,7 @@ Gestor de anúncios com IA para negócios brasileiros, dentro do seu assistente.
 
 ## Como usar
 1. Instale o plugin e entre com sua conta Intelimidia quando o assistente pedir (OAuth). Dá para autorizar só leitura.
-2. Pergunte do seu jeito, por exemplo: "faz um anúncio pra mim", "meus anúncios não estão dando resultado" ou "tem um concorrente na minha cidade que aparece mais que eu".
+2. Pergunte do seu jeito, por exemplo: "por que meu negócio não cresce?", "faz um anúncio pra mim", "meus anúncios não estão dando resultado" ou "tem um concorrente na minha cidade que aparece mais que eu".
 
 Precisa de uma conta Intelimidia; a tela de login tem o link para criar uma. Criar e publicar anúncios depende do plano.
 
@@ -41,8 +42,9 @@ Precisa de uma conta Intelimidia; a tela de login tem o link para criar uma. Cri
 ## Dados e serviços externos
 - **Conector da Intelimidia** (`https://mcp.intelimidia.com.br/mcp`): lê os dados da sua conta, como anúncios, resultados, clientes e contatos recebidos, só com a sua autorização. O registro de uso (qual ferramenta, quando, se deu certo) fica guardado por 90 dias, sem o conteúdo da conversa.
 - **Bibliotecas públicas de anúncios** da Meta (`facebook.com/ads/library`) e do Google (`adstransparency.google.com`): a habilidade `concorrente-aparece-mais` busca nelas o nome do concorrente que você informar. Nenhum dado da sua conta é enviado.
+- **Busca na web do seu assistente**: a habilidade `diagnostico-do-negocio` pede ao assistente que confira em páginas públicas onde o cliente do seu ramo compra na sua cidade (aplicativo de entrega, Google Maps, marketplace). Usa só o ramo, a cidade e o nome do concorrente que você informar. Nenhum dado da sua conta é enviado.
 
 ## English
-Intelimidia is an AI ads manager for Brazilian businesses. This plugin connects the Intelimidia MCP server and adds 17 skills: create ads from a video, diagnose underperforming ads, compare with a local competitor and your niche, boost Instagram posts, review creatives, reports, leads, AI autopilot, agency client reports, budget, rejected ads, tracking links, multi-network ads and holiday campaigns.
+Intelimidia is an AI ads manager for Brazilian businesses. This plugin connects the Intelimidia MCP server and adds 18 skills: find out why your business sells less than a competitor and what to fix first (even when the answer is not ads), create ads from a video, diagnose underperforming ads, compare with a local competitor and your niche, boost Instagram posts, review creatives, reports, leads, AI autopilot, agency client reports, budget, rejected ads, tracking links, multi-network ads and holiday campaigns.
 
-**Data and external services.** The connector reads your Intelimidia account data (ads, results, clients, leads) with your authorization; the usage log (which tool, when, whether it worked) is kept for 90 days, without conversation content. The `concorrente-aparece-mais` skill also searches the public Meta Ad Library (`facebook.com/ads/library`) and Google Ads Transparency Center (`adstransparency.google.com`) for the competitor name you give; no account data is sent there.
+**Data and external services.** The connector reads your Intelimidia account data (ads, results, clients, leads) with your authorization; the usage log (which tool, when, whether it worked) is kept for 90 days, without conversation content. The `concorrente-aparece-mais` skill also searches the public Meta Ad Library (`facebook.com/ads/library`) and Google Ads Transparency Center (`adstransparency.google.com`) for the competitor name you give; no account data is sent there. The `diagnostico-do-negocio` skill asks your assistant to check public web pages for where customers of your niche buy in your city, using only the niche, city and competitor name you give.

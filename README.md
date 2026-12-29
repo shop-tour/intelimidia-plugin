@@ -1,12 +1,14 @@
 # Intelimidia para assistentes de IA
 
-Gestor de anúncios com IA para negócios brasileiros, dentro do Claude, ChatGPT, Codex, Grok e outros assistentes. Pergunte do seu jeito:
+Descubra por que o seu negócio vende menos que o concorrente ou parou de crescer, e o que corrigir primeiro. Dentro do Claude, ChatGPT, Codex, Grok e outros assistentes. Pergunte do seu jeito:
 
+- "por que meu negócio não cresce?"
+- "o concorrente da minha cidade vende mais que eu"
 - "meus anúncios não estão dando resultado"
 - "tem um concorrente na minha cidade que aparece bem mais que eu"
 - "preciso entender como dar certo no meu nicho"
 
-A Intelimidia olha os números reais da sua conta, compara com o seu ramo e a sua cidade, e cria anúncios em vídeo para Instagram, Facebook, Google e TikTok.
+A Intelimidia olha o negócio inteiro: onde o cliente do seu ramo compra, se você é achado, oferta, atendimento e reputação. Diz a causa mais provável e a primeira correção, mesmo quando a resposta não é anúncio. Quando é anúncio, olha os números reais da sua conta, compara com o seu ramo e a sua cidade, e cria anúncios em vídeo para Instagram, Facebook, Google e TikTok.
 
 ## Conector (MCP)
 
@@ -27,10 +29,11 @@ Em versões antigas do Claude Code:
 /plugin install intelimidia@intelimidia
 ```
 
-O plugin liga o conector e traz 17 habilidades em português (também entendem inglês e espanhol):
+O plugin liga o conector e traz 18 habilidades em português (também entendem inglês e espanhol):
 
 | Habilidade | Para quando a pessoa diz |
 |---|---|
+| `diagnostico-do-negocio` | "por que meu negócio não cresce?", "o concorrente vende mais que eu", "as vendas caíram" |
 | `criar-anuncio` | "faz um anúncio pra mim", "quero anunciar", "quero mais clientes" |
 | `anuncio-nao-performa` | "meu anúncio não dá resultado", "gastei e não vendi" |
 | `concorrente-aparece-mais` | "o concorrente da minha cidade aparece mais que eu" |
@@ -59,7 +62,7 @@ Precisa de uma conta Intelimidia; a tela de login tem o link para criar uma. Cri
 
 ## English
 
-Intelimidia is an AI ads manager for Brazilian businesses. Connect the MCP server at `https://mcp.intelimidia.com.br/mcp` (OAuth) in any assistant that supports remote MCP connectors, or install the Claude Code plugin above. It diagnoses underperforming ads, compares you with your niche and a local competitor, and creates video ads for Instagram, Facebook, Google and TikTok.
+Intelimidia tells Brazilian business owners why they sell less than a competitor or stopped growing, and what to fix first, even when the answer is not ads. It is also an AI ads manager. Connect the MCP server at `https://mcp.intelimidia.com.br/mcp` (OAuth) in any assistant that supports remote MCP connectors, or install the Claude Code plugin above. It diagnoses underperforming ads, compares you with your niche and a local competitor, and creates video ads for Instagram, Facebook, Google and TikTok.
 
 ## Licença
 

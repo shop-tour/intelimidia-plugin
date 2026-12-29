@@ -11,7 +11,7 @@ Fale simples, como para o dono de um negócio, não para um gestor de tráfego. 
 2. **Números.** Chame `diagnose_ads` (período `week`, depois `month` se a semana tiver pouco dado): ele diz em que etapa o resultado se perde, com os números e os piores anúncios. Se essa ferramenta não existir, use `get_ads_dashboard` e `get_ad_metrics` dos 3 piores. Para saber se o custo está caro ou normal, chame `compare_with_niche`. Explique, nesta ordem:
    - Ninguém vê (impressões baixas): verba, prazo (`list_budget_pacing_options`) ou anúncio parado/reprovado (`get_ad_review_status`).
    - Vê mas não clica (CTR baixo): o vídeo não prende. Veja a retenção do vídeo.
-   - Clica mas não compra: o problema está depois do clique (página, WhatsApp, oferta). Diga isso com franqueza.
+   - Clica mas não compra: o problema está depois do clique (página, WhatsApp, oferta). Diga isso com franqueza e siga a habilidade `diagnostico-do-negocio` para achar a causa fora do anúncio.
 3. **Causa provável.** Para o vídeo do pior anúncio, ofereça `request_video_analysis` (consome crédito do plano: confirme antes). Mostre a nota por eixo e as 3 recomendações com maior impacto. Chame `list_ads_manager_suggestions` e traga as sugestões pendentes com o impacto estimado.
 4. **Próximo passo, um só.** Termine com uma ação concreta: aprovar uma sugestão do gestor, trocar o vídeo, ajustar o prazo da verba ou criar um anúncio novo. Ações que mudam a conta só com o "sim" da pessoa.
 

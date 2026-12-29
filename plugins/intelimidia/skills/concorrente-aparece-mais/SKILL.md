@@ -14,6 +14,8 @@ description: Use quando a pessoa diz que um concorrente da cidade ou do bairro a
    - Foco na região: segmentação pela cidade ou bairro ao criar o anúncio.
 5. Ofereça criar o primeiro anúncio agora (`create_ad`, só com o "sim" dela).
 
+Se o concorrente vende mais por um motivo que não é anúncio (está num aplicativo de entrega ou marketplace em que a pessoa não está, tem mais avaliações, entrega ou parcela), diga isso antes do plano e siga `diagnostico-do-negocio`.
+
 Nunca invente número do concorrente. O que não veio da biblioteca pública fica como "não visto".
 
 ## Sempre
