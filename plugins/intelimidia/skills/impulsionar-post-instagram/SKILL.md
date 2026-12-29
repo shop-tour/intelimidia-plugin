@@ -1,6 +1,6 @@
 ---
 name: impulsionar-post-instagram
-description: Use quando a pessoa quer impulsionar, turbinar ou promover um post ou reels do Instagram, transformar um vídeo que já postou em anúncio, ou diz que o botão impulsionar do Instagram gasta e não traz cliente ("impulsionar post", "turbinar reels", "promover publicação"). Também em inglês ("boost my Instagram post", "promote my reel") e espanhol ("promocionar mi publicación"). Usa o vídeo do Instagram conectado para criar um anúncio que roda em várias redes, não só no Instagram.
+description: Use quando a pessoa quer impulsionar, turbinar ou promover um post ou reels do Instagram, transformar um vídeo que já postou em anúncio, ou diz que o botão impulsionar do Instagram gasta e não traz cliente ("impulsionar post", "turbinar reels", "promover publicação", "na hora de impulsionar deixo o público no automático ou escolho eu?"). Também em inglês ("boost my Instagram post", "promote my reel") e espanhol ("promocionar mi publicación"). Usa o vídeo do Instagram conectado para criar um anúncio que roda em várias redes, não só no Instagram.
 ---
 
 # Impulsionar post do Instagram
