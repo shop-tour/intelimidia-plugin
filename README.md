@@ -52,6 +52,10 @@ O plugin liga o conector e traz 18 habilidades em português (também entendem i
 | `usar-minha-conta-de-anuncios` | "já tenho conta no Meta Ads ou Google Ads" |
 | `feedback-intelimidia` | "não está funcionando", "quero cancelar", "tenho uma sugestão" |
 
+### Reclamação ou sugestão (`send_feedback`)
+
+Só com o seu "sim", o assistente envia ao time da Intelimidia um resumo curto do problema, escrito por ele, para o time corrigir. Não vão a sua mensagem, trechos da conversa, e-mail, telefone nem documento. Fica ligado à sua conta por um código, sem o seu nome. É a única ferramenta do conector que grava algo; todas as outras só leem a conta.
+
 ## Conta e planos
 
 Precisa de uma conta Intelimidia; a tela de login tem o link para criar uma. Criar e publicar anúncios depende do plano: veja os [planos](https://intelimidia.com.br/).
@@ -63,6 +67,8 @@ Precisa de uma conta Intelimidia; a tela de login tem o link para criar uma. Cri
 ## English
 
 Intelimidia tells Brazilian business owners why they sell less than a competitor or stopped growing, and what to fix first, even when the answer is not ads. It is also an AI ads manager. Connect the MCP server at `https://mcp.intelimidia.com.br/mcp` (OAuth) in any assistant that supports remote MCP connectors, or install the Claude Code plugin above. It diagnoses underperforming ads, compares you with your niche and a local competitor, and creates video ads for Instagram, Facebook, Google and TikTok.
+
+Feedback (`send_feedback`): only after you say yes, the assistant sends the Intelimidia team a short summary of the issue, written by the assistant, so the team can fix it. Your message, parts of the conversation, e-mail, phone and documents are not sent. It is linked to your account by an ID, without your name. It is the only tool in the connector that writes anything; all the others are read-only.
 
 ## Licença
 
