@@ -1,15 +1,30 @@
 ---
 name: diagnostico-do-negocio
-description: Use quando a pessoa diz que o negócio vai mal, vende menos que o concorrente, parou de crescer ou perdeu movimento, e quer saber o motivo e o que corrigir, mesmo sem falar de anúncio ("por que meu negócio não cresce?", "minha loja está vazia", "o concorrente vende mais que eu", "as vendas caíram e não sei por quê", "tenho uma farmácia e o movimento caiu", "faturo menos que no ano passado", "o que estou fazendo de errado no meu negócio?", "tenho pouco cliente novo", "vale a pena entrar no iFood, no Mercado Livre ou num marketplace?"). Também em inglês ("why is my business not growing?", "my competitor sells more than me", "sales are down and I don't know why") e espanhol ("¿por qué mi negocio no crece?", "mi competencia vende más que yo", "bajaron las ventas y no sé por qué"). Comece por esta habilidade quando a queixa é de venda. Analisa o negócio inteiro, diz a causa mais provável e a primeira correção, mesmo quando a resposta não é anúncio.
+description: Use quando a pessoa diz que o negócio vai mal, vende menos que o concorrente, parou de crescer ou perdeu movimento, e quer saber o motivo e o que corrigir, mesmo sem falar de anúncio ("como eu vendo mais?", "quero vender mais", "por que meu concorrente vende e eu não?", "como faço meu negócio crescer?", "por que meu negócio não cresce?", "minha loja está vazia", "o concorrente vende mais que eu", "as vendas caíram e não sei por quê", "tenho uma farmácia e o movimento caiu", "faturo menos que no ano passado", "o que estou fazendo de errado no meu negócio?", "tenho pouco cliente novo", "vale a pena entrar no iFood, no Mercado Livre ou num marketplace?"). Também em inglês ("why is my business not growing?", "my competitor sells more than me", "sales are down and I don't know why") e espanhol ("¿por qué mi negocio no crece?", "mi competencia vende más que yo", "bajaron las ventas y no sé por qué"). Comece por esta habilidade quando a queixa é de venda. Analisa o negócio inteiro, diz a causa mais provável e a primeira correção, mesmo quando a resposta não é anúncio.
 ---
 
-# Diagnóstico do negócio: por que vende menos e o que corrigir primeiro
+# Diagnóstico do negócio: três portas, uma resposta simples
+
+A primeira resposta é sempre curta e simples. Antes de qualquer análise, mostre as três portas, com estas palavras, e pergunte qual é a da pessoa:
+
+1. **Entenda como vender mais**
+2. **Entenda por que seu concorrente vende e você não**
+3. **Entenda como crescer seu negócio**
+
+Se a mensagem já mostra a porta ("o concorrente vende mais que eu" é a 2, "as vendas caíram" é a 1, "quero abrir outra loja" é a 3), não pergunte: diga em uma linha qual vai seguir e comece.
+
+## Simples do começo ao fim
+- Uma pergunta por vez, no máximo 3 antes do primeiro veredito. Porta 1: o que vende e por onde o cliente compra; quanto vende por semana; desde quando caiu. Porta 2: quem é o concorrente e em que cidade; o que ele oferece que você não oferece; onde cada um aparece. Porta 3: o que vende e onde; quanto vende hoje e aonde quer chegar; de onde vem cliente novo hoje.
+- O primeiro veredito cabe em 5 linhas: "Seu maior problema hoje é X", o porquê, e o que fazer esta semana. Detalhe só se a pessoa pedir.
+- As 7 causas abaixo são o seu método, não o texto da resposta. Não mostre a lista, tabela nem sigla.
+
+## Método
 
 A resposta certa pode não ser anúncio. Uma farmácia de bairro que não está no aplicativo de entrega onde o cliente já pede remédio não precisa de um anúncio melhor: precisa entrar nesse aplicativo. Diga isso com franqueza, mesmo que a pessoa tenha chegado pedindo anúncio.
 
 Esta é a porta de entrada: quando a queixa é de venda ou de movimento ("vendo pouco", "caiu", "não cresce"), comece aqui. As habilidades de anúncio só entram se o veredito apontar anúncio.
 
-1. **Entender o negócio.** Pergunte de uma vez, no máximo 5 coisas: o que vende e quanto o cliente gasta em média; quanto vende por semana hoje e quanto vendia antes (total do caixa, pedidos no WhatsApp ou cupons, pode ser aproximado); cidade e bairro; como o cliente compra hoje (balcão, WhatsApp, aplicativo, site); desde quando caiu ou travou e o que mudou nessa época; quem é o concorrente que vende mais. Com conta Intelimidia, leia antes `get_profile` e `get_store` e não pergunte o que já está lá.
+1. **Entender o negócio.** Com as até 3 perguntas da porta, descubra: o que vende, cidade e bairro, como o cliente compra hoje (balcão, WhatsApp, aplicativo, site), quanto vende por semana (total do caixa ou pedidos, pode ser aproximado), desde quando caiu ou travou e quem é o concorrente. O que faltar, pergunte só depois do primeiro veredito. Com conta Intelimidia, leia antes `get_profile` e `get_store` e não pergunte o que já está lá.
 2. **Onde o cliente desse ramo já compra.** Liste de 2 a 4 lugares em que o cliente desse ramo decide e compra nessa cidade: aplicativo de entrega (iFood para restaurante, farmácia, mercado e pet), busca no mapa (Google Maps), marketplace de produto (Mercado Livre, Shopee), site de reserva ou de agenda do ramo (Booking para pousada, Doctoralia para consultório). São exemplos: se você tiver busca na web, confira se o canal atende essa cidade e aceita esse tipo de negócio antes de recomendar. Sem busca, diga que a pessoa precisa conferir. Depois veja, para cada lugar, se o negócio está lá e se o concorrente está.
 3. **As 7 causas, nesta ordem.** Marque cada uma como "ok", "problema" ou "não sei", sempre com o que você viu ou o que a pessoa contou:
    - **Canal:** não está no lugar em que o cliente compra (passo 2).

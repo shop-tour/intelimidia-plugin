@@ -1,6 +1,6 @@
 # Intelimidia para assistentes de IA
 
-Descubra por que o seu negócio vende menos que o concorrente ou parou de crescer, e o que corrigir primeiro. Dentro do Claude, ChatGPT, Codex, Grok e outros assistentes. Pergunte do seu jeito:
+Entenda como vender mais, por que o seu concorrente vende e você não, e como crescer o seu negócio. Dentro do Claude, ChatGPT, Codex, Grok e outros assistentes. Pergunte do seu jeito:
 
 - "por que meu negócio não cresce?"
 - "o concorrente da minha cidade vende mais que eu"
@@ -33,7 +33,7 @@ O plugin liga o conector e traz 18 habilidades em português (também entendem i
 
 | Habilidade | Para quando a pessoa diz |
 |---|---|
-| `diagnostico-do-negocio` | "por que meu negócio não cresce?", "o concorrente vende mais que eu", "as vendas caíram" |
+| `diagnostico-do-negocio` | "como eu vendo mais?", "por que meu concorrente vende e eu não?", "como faço meu negócio crescer?" |
 | `criar-anuncio` | "faz um anúncio pra mim", "quero anunciar", "quero mais clientes" |
 | `anuncio-nao-performa` | "meu anúncio não dá resultado", "gastei e não vendi" |
 | `concorrente-aparece-mais` | "o concorrente da minha cidade aparece mais que eu" |

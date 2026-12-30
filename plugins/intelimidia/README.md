@@ -1,10 +1,10 @@
 # Intelimidia
 
-Descubra por que o seu negócio vende menos que o concorrente ou parou de crescer, e o que corrigir primeiro, mesmo quando a resposta não é anúncio. E um gestor de anúncios com IA para negócios brasileiros, dentro do seu assistente. Este plugin liga o conector da Intelimidia (`https://mcp.intelimidia.com.br/mcp`) e traz 18 habilidades em português:
+Entenda como vender mais, por que o seu concorrente vende e você não, e como crescer o seu negócio. O diagnóstico diz o que corrigir primeiro, mesmo quando a resposta não é anúncio. E um gestor de anúncios com IA para negócios brasileiros, dentro do seu assistente. Este plugin liga o conector da Intelimidia (`https://mcp.intelimidia.com.br/mcp`) e traz 18 habilidades em português:
 
 | Habilidade | Para quando a pessoa diz |
 |---|---|
-| `diagnostico-do-negocio` | "por que meu negócio não cresce?", "o concorrente vende mais que eu", "as vendas caíram" |
+| `diagnostico-do-negocio` | "como eu vendo mais?", "por que meu concorrente vende e eu não?", "como faço meu negócio crescer?" |
 | `criar-anuncio` | "faz um anúncio pra mim", "quero anunciar", "quero mais clientes" |
 | `anuncio-nao-performa` | "meu anúncio não dá resultado", "gastei e não vendi" |
 | `concorrente-aparece-mais` | "o concorrente da minha cidade aparece mais que eu" |
